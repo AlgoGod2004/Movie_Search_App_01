@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+   
+}
+.container{
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    width: 800px;
+}
+#input{
+    height: 42px;
+    width: 290px;
+    padding: 10px;
+    border-radius: 13px;
+    border: 2px solid grey;
+    font-size: 1.2rem;
+    margin: 10px;
+}
+#search{
+   height: 42px;
+   width:120px;
+   padding:6px;
+   border-radius: 9px;
+   border: 2px solid grey;
+   font-size: 1.2rem;
+}
+.card{
+    width:550px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    text-align:center;
+    font-size: 1.2rem;
+}
+.card img{
+    width:100%;
+    border-radius:10px;
+}
